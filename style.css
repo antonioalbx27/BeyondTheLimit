@@ -849,7 +849,7 @@ a:focus-visible {
 
 /* ---------------------------------- RESPONSIVE ---------------------------------- */
 
-/* Laptop */
+
 @media (max-width: 1200px) {
     .wrap {
         width: min(100% - 3rem, 1100px);
@@ -906,7 +906,7 @@ a:focus-visible {
     }
 }
 
-/* Landscape tablet */
+
 @media (max-width: 960px) {
     main {
         padding-top: 2.5rem;
